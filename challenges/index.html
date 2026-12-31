@@ -95,7 +95,10 @@ nav a:hover{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:480px){.tiles{gap:.8rem}.tiles .pic{height:130px;padding:1rem}}
 .sm{font-size:clamp(2.4rem,6vw,4rem)}
 .college{margin-bottom:1rem}
-.college p:last-child{margin:0}
+.years{width:100%;border-collapse:collapse;margin-top:1.4rem;text-align:left}
+.years th,.years td{padding:.8rem 1rem .8rem 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.years thead th{font-family:var(--head);font-weight:600;font-size:1.05rem;color:var(--muted);border-bottom:2px solid var(--ink);padding-bottom:.4rem}
+.years tbody th{font-family:var(--head);font-weight:700;font-size:1.6rem;line-height:1;width:7rem}
 .college[hidden]{display:none}
 .hero{padding:4rem 0 2rem}
 .hero .lede{font-size:1.3rem;margin-top:1.5rem;color:var(--muted)}
@@ -156,22 +159,42 @@ footer{padding:2rem 0;font-size:.95rem;color:var(--muted);border-top:1px solid v
       <div class="panel college" role="tabpanel" id="fiu" aria-labelledby="t-fiu">
         <h3>Florida International University</h3>
         <p>This challenge is planned for engineering and design students at FIU.</p>
-        <p><strong>Technical challenge:</strong> to be announced.</p>
+        <table class="years">
+          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
+          </tbody>
+        </table>
       </div>
       <div class="panel college" role="tabpanel" id="um" aria-labelledby="t-um">
         <h3>University of Miami</h3>
         <p>This challenge is planned for engineering and design students at the University of Miami.</p>
-        <p><strong>Technical challenge:</strong> to be announced.</p>
+        <table class="years">
+          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
+          </tbody>
+        </table>
       </div>
       <div class="panel college" role="tabpanel" id="fau" aria-labelledby="t-fau">
         <h3>Florida Atlantic University</h3>
         <p>This challenge is planned for engineering and design students at FAU.</p>
-        <p><strong>Technical challenge:</strong> to be announced.</p>
+        <table class="years">
+          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
+          </tbody>
+        </table>
       </div>
       <div class="panel college" role="tabpanel" id="mdc" aria-labelledby="t-mdc">
         <h3>Miami Dade College</h3>
         <p>This challenge is planned for students in Miami Dade College’s aviation program.</p>
-        <p><strong>Technical challenge:</strong> to be announced.</p>
+        <table class="years">
+          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </header>
