@@ -1,6 +1,7 @@
 # HEICO Engineering Awards
 
 - `index.html` is the student page (questionnaire, subsidiary match, saves to the database).
+- `challenges/index.html` is the Challenges page: how the award works. It has no entry form yet.
 - `admin/index.html` is HEICO Engineering Awards Admin: sign in, see entries, open resumes, delete entries, export CSV.
 - `sql/setup.sql` creates the database tables, the private resume storage and the access rules.
 - `config.js` holds the Supabase project address and public (anon) key.
