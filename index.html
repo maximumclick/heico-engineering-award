@@ -89,7 +89,10 @@ nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .hero .lede{font-size:1.3rem;margin-top:1.5rem;color:var(--muted)}
 .big{font-size:clamp(2.6rem,7vw,4.6rem)}
 .intro{font-size:1.3rem;color:var(--muted);margin-bottom:3rem}
-.prize{margin-top:1.6rem}
+.prize{margin-top:1.6rem;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.prize .all{grid-column:1/-1}
+.prize ul{margin:0;padding-left:1.2rem}
+@media (max-width:720px){.prize{grid-template-columns:1fr}}
 .prize p{margin:0}
 .prize .amt{font-family:var(--head);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1.05}
 .cta{margin-top:2rem;max-width:none;display:flex;flex-wrap:wrap;gap:.8rem .6rem}
@@ -171,10 +174,10 @@ footer{padding:2rem 0;font-size:.95rem;color:var(--muted);border-top:1px solid v
   <section id="awards">
     <div class="wrap">
       <h2>Awards</h2>
-      <p>The annual winner gets a $5,000 prize and an internship offer.</p>
-      <div class="two prize">
-        <div class="panel"><p class="amt">$5,000</p><p>Prize for the annual winner</p></div>
-        <div class="panel r"><p class="amt">Internship</p><p>Offer for the annual winner</p></div>
+      <div class="prize">
+        <div class="panel"><h3>Annual winner</h3><p class="amt">$5,000</p><p>Prize, plus an internship offer</p></div>
+        <div class="panel r"><h3>Collegiate winners</h3><p class="amt">$1,000</p><p>Prize for each winner</p></div>
+        <div class="panel all"><h3>All participants</h3><ul><li>Access to a streamlined internship and early career application</li><li>Access to our <a href="#find">subsidiary matching tool</a></li></ul></div>
       </div>
     </div>
   </section>
