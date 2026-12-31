@@ -100,10 +100,18 @@ nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .value ul{margin:0;padding-left:1.2rem;columns:2;column-gap:2.5rem}
 .value li{break-inside:avoid;padding:.15rem 0}
 @media (max-width:600px){.value ul{columns:1}}
-.years{width:100%;border-collapse:collapse;margin-top:1.4rem;text-align:left}
-.years th,.years td{padding:.8rem 1rem .8rem 0;border-bottom:1px solid var(--line);vertical-align:baseline}
-.years thead th{font-family:var(--head);font-weight:600;font-size:1.05rem;color:var(--muted);border-bottom:2px solid var(--ink);padding-bottom:.4rem}
-.years tbody th{font-family:var(--head);font-weight:700;font-size:1.6rem;line-height:1;width:7rem}
+.years{margin-top:1.4rem}
+.yhead,.years summary{display:grid;grid-template-columns:1fr 9rem 1.5rem;gap:1rem;align-items:center}
+.yhead{font-family:var(--head);font-weight:600;font-size:1.05rem;color:var(--muted);border-bottom:2px solid var(--ink);padding-bottom:.4rem}
+.years details{padding:0}
+.years summary{list-style:none;padding:.8rem 0;font-size:1.6rem;font-weight:700}
+.years summary::-webkit-details-marker{display:none}
+.years summary:hover{color:var(--blue2)}
+.years summary::after{content:"";width:.6rem;height:.6rem;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(45deg);justify-self:center;margin-top:-.3rem}
+.years details[open] summary::after{transform:rotate(-135deg);margin-top:.3rem}
+.years .st{font:1rem/1.4 var(--body)}
+.years details p{margin:0;padding:0 0 1.2rem}
+.years .ttl{font-family:var(--head);font-weight:600;font-size:1.45rem;line-height:1.2}
 .college[hidden]{display:none}
 .hero{padding:4rem 0 2rem}
 .hero .lede{font-size:1.3rem;margin-top:1.5rem;color:var(--muted)}
@@ -164,12 +172,13 @@ footer{padding:2rem 0;font-size:.95rem;color:var(--muted);border-top:1px solid v
       <div class="panel college" role="tabpanel" id="fiu" aria-labelledby="t-fiu">
         <h3>Florida International University</h3>
         <p>This challenge is planned for engineering and design students at FIU.</p>
-        <table class="years">
-          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
-          </tbody>
-        </table>
+        <div class="years">
+          <div class="yhead" aria-hidden="true"><span>Challenge year</span><span>Status</span></div>
+          <details>
+            <summary><span class="yr">2027</span><span class="st">Not open yet</span></summary>
+            <p class="ttl">Aligning a Six Spline Socket with the Set Screw</p>
+          </details>
+        </div>
         <div class="value">
           <h4>What we value</h4>
           <ul>
@@ -185,12 +194,13 @@ footer{padding:2rem 0;font-size:.95rem;color:var(--muted);border-top:1px solid v
       <div class="panel college" role="tabpanel" id="um" aria-labelledby="t-um">
         <h3>University of Miami</h3>
         <p>This challenge is planned for engineering and design students at the University of Miami.</p>
-        <table class="years">
-          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
-          </tbody>
-        </table>
+        <div class="years">
+          <div class="yhead" aria-hidden="true"><span>Challenge year</span><span>Status</span></div>
+          <details>
+            <summary><span class="yr">2027</span><span class="st">Not open yet</span></summary>
+            <p class="ttl">Inserting and Removing Blade Locks</p>
+          </details>
+        </div>
         <div class="value">
           <h4>What we value</h4>
           <ul>
@@ -206,12 +216,13 @@ footer{padding:2rem 0;font-size:.95rem;color:var(--muted);border-top:1px solid v
       <div class="panel college" role="tabpanel" id="fau" aria-labelledby="t-fau">
         <h3>Florida Atlantic University</h3>
         <p>This challenge is planned for engineering and design students at FAU.</p>
-        <table class="years">
-          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
-          </tbody>
-        </table>
+        <div class="years">
+          <div class="yhead" aria-hidden="true"><span>Challenge year</span><span>Status</span></div>
+          <details>
+            <summary><span class="yr">2027</span><span class="st">Not open yet</span></summary>
+            <p>To be announced</p>
+          </details>
+        </div>
         <div class="value">
           <h4>What we value</h4>
           <ul>
@@ -227,12 +238,13 @@ footer{padding:2rem 0;font-size:.95rem;color:var(--muted);border-top:1px solid v
       <div class="panel college" role="tabpanel" id="mdc" aria-labelledby="t-mdc">
         <h3>Miami Dade College</h3>
         <p>This challenge is planned for students in Miami Dade College’s aviation program.</p>
-        <table class="years">
-          <thead><tr><th scope="col">Year</th><th scope="col">Challenge</th><th scope="col">Status</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">2027</th><td>To be announced</td><td>Not open yet</td></tr>
-          </tbody>
-        </table>
+        <div class="years">
+          <div class="yhead" aria-hidden="true"><span>Challenge year</span><span>Status</span></div>
+          <details>
+            <summary><span class="yr">2027</span><span class="st">Not open yet</span></summary>
+            <p>To be announced</p>
+          </details>
+        </div>
         <div class="value">
           <h4>What we value</h4>
           <ul>
