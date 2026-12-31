@@ -1,7 +1,7 @@
-# HEICO Early Careers: storage server and Admin site
+# HEICO Engineering Awards: storage server and Admin site
 
-Receives questionnaire submissions from the public HEICO Early Careers page and serves the
-password-protected HEICO Early Careers Admin site, where entries can be reviewed and deleted.
+Receives questionnaire submissions from the public HEICO Engineering Awards page and serves the
+password-protected HEICO Engineering Awards Admin site, where entries can be reviewed and deleted.
 
 ## Run
     npm install

@@ -1,4 +1,4 @@
-// HEICO Early Careers server: receives questionnaire submissions and serves the Admin site.
+// HEICO Engineering Awards server: receives questionnaire submissions and serves the Admin site.
 // Run: ADMIN_PASSWORD="choose-a-long-password" ALLOWED_ORIGIN="https://careers.yourdomain.com" node server.js
 const express = require('express');
 const multer = require('multer');
@@ -158,4 +158,4 @@ app.delete('/api/admin/submissions/:id', requireAdmin, (req, res) => {
 app.use('/admin', express.static(path.join(__dirname, 'admin'), { index: 'index.html' }));
 app.get('/', (req, res) => res.redirect('/admin/'));
 
-app.listen(PORT, () => console.log('HEICO Early Careers server on port ' + PORT));
+app.listen(PORT, () => console.log('HEICO Engineering Awards server on port ' + PORT));

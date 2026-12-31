@@ -1,4 +1,4 @@
--- HEICO Early Careers database setup. Paste this whole file into the Supabase SQL Editor and click Run.
+-- HEICO Engineering Awards database setup. Paste this whole file into the Supabase SQL Editor and click Run.
 
 create table if not exists public.submissions (
   id uuid primary key default gen_random_uuid(),
